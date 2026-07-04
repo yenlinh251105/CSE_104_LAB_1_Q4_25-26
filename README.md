@@ -1,2 +1,9 @@
 # CSE_104_LAB_1_Q4_25-26
-Code của những bài tập trên lớp CSE 104_LAB 1_Q4 25-26
+Code của 7 bài tập trên lớp CSE 104_LAB 1_Q4 25-26
+1. EIMONE
+2. EIPOINT
+3. EIUTHU
+4. EIEVERYN
+5. EIUTRIGLE
+6. EISNAIL
+7. EIUFING
